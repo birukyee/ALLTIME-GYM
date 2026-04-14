@@ -1,0 +1,124 @@
+.add-member-view {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6B7280;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+}
+
+.add-card {
+  background: white;
+  padding: 3rem;
+  border-radius: 24px;
+  border: 1px solid #F3F4F6;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.form-header h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; }
+.form-header p { color: #9CA3AF; margin-bottom: 2.5rem; }
+
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.field-group { display: flex; flex-direction: column; gap: 8px; }
+.field-group.full-width { grid-column: span 2; }
+
+.field-group label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.field-group input {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #F9FAFB;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.field-group input:focus {
+  border-color: #111;
+  background: white;
+  outline: none;
+}
+
+/* Plan Selection Styles */
+.section-title { font-size: 0.85rem; font-weight: 700; margin: 2rem 0 1rem; text-transform: uppercase; color: #9CA3AF; }
+
+.plan-grid-selection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 2.5rem;
+}
+
+.plan-item {
+  padding: 16px;
+  border: 2px solid #F3F4F6;
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.plan-item.active {
+  background: #111;
+  color: white;
+  border-color: #111;
+}
+
+.plan-n { display: block; font-weight: 700; font-size: 0.9rem; }
+.plan-p { font-size: 0.8rem; opacity: 0.7; }
+
+/* The "Beautiful Box" for the Calculated End Date */
+.date-display-box {
+  padding: 14px;
+  border-radius: 12px;
+  background: #ECFDF5; /* Light Green */
+  border: 1.5px dashed #10B981; /* Dashed Green */
+  color: #065F46;
+  font-weight: 700;
+  font-size: 1rem;
+  min-height: 52px; /* Matches height of input */
+  display: flex;
+  align-items: center;
+}
+
+/* Save Button */
+.confirm-btn {
+  width: 100%;
+  padding: 18px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: transform 0.2s;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  background: #000;
+}
