@@ -1,11 +1,11 @@
 /* Container Layout */
 .members-page-wrapper {
   padding: 2.5rem;
-  background-color: #F9FAFB;
+  background-color: #0a0a0a; /* Match Sidebar/Dashboard */
   min-height: 100vh;
 }
 
-/* Header with Green Button */
+/* Header with Lime Button */
 .members-header {
   display: flex;
   justify-content: space-between;
@@ -14,46 +14,48 @@
 }
 
 .header-text h1 {
-  font-size: 1.75rem;
+  font-size: 2.2rem;
   font-weight: 800;
-  color: #111;
+  background: linear-gradient(90deg, #dfff4f, #9eff00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin: 0;
 }
 
 .header-text p {
   color: #6B7280;
-  font-size: 0.9rem;
+  font-size: 1rem;
   margin-top: 4px;
 }
 
 .btn-green-add {
-  background-color: #10B981; /* Emerald Green */
-  color: white;
+  background-color: #9eff00; /* Bright Lime */
+  color: #000;
   border: none;
-  padding: 12px 24px;
-  border-radius: 12px;
-  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: 800;
   display: flex;
   align-items: center;
   gap: 8px;
   cursor: pointer;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+  box-shadow: 0 4px 20px rgba(158, 255, 0, 0.2);
 }
 
 .btn-green-add:hover {
-  background-color: #059669;
+  background-color: #bfff00;
   transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.35);
+  box-shadow: 0 8px 25px rgba(158, 255, 0, 0.3);
 }
 
-/* Table Card Styling */
+/* Table Card Styling - High-End Dark */
 .table-card {
-  background: white;
-  border-radius: 20px;
-  border: 1px solid #F3F4F6;
+  background: #111111;
+  border-radius: 24px;
+  border: 1px solid #222;
   overflow: hidden;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
 .custom-table {
@@ -63,21 +65,21 @@
 }
 
 .custom-table th {
-  background: #F9FAFB;
+  background: #0d0d0d;
   padding: 18px 24px;
   font-size: 0.75rem;
   font-weight: 700;
   color: #9CA3AF;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  border-bottom: 1px solid #F3F4F6;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid #222;
 }
 
 .custom-table td {
   padding: 20px 24px;
-  border-bottom: 1px solid #F9FAFB;
-  font-size: 0.95rem;
-  color: #374151;
+  border-bottom: 1px solid #1a1a1a;
+  font-size: 1rem;
+  color: #E5E7EB;
   vertical-align: middle;
 }
 
@@ -87,74 +89,72 @@
 }
 
 .clickable-row:hover {
-  background-color: #F9FAFB;
+  background-color: rgba(158, 255, 0, 0.02);
 }
 
 .name-cell {
   font-weight: 700;
-  color: #111;
+  color: #ffffff;
 }
 
 /* Plan Badge */
 .plan-tag {
-  background: #F3F4F6;
+  background: #1a1a1a;
   padding: 6px 12px;
   border-radius: 8px;
   font-size: 0.8rem;
-  font-weight: 600;
-  color: #4B5563;
+  font-weight: 700;
+  color: #9eff00; /* Lime Plan Tags */
+  border: 1px solid #333;
 }
 
-/* Status Pills (Red for Unpaid/Expired, Green for Paid) */
+/* Status Pills */
 .status-pill {
-  padding: 6px 14px;
+  padding: 8px 16px;
   border-radius: 99px;
   font-size: 0.75rem;
-  font-weight: 700;
+  font-weight: 800;
   display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .status-pill.paid {
-  background-color: #ECFDF5;
-  color: #10B981;
+  background-color: rgba(158, 255, 0, 0.1);
+  color: #9eff00;
+  border: 1px solid rgba(158, 255, 0, 0.2);
 }
 
 .status-pill.unpaid, .status-pill.expired {
-  background-color: #FEF2F2;
+  background-color: rgba(239, 68, 68, 0.1);
   color: #EF4444;
+  border: 1px solid rgba(239, 68, 68, 0.2);
 }
 
-/* Action Icons Row */
+/* Action Icons */
 .action-flex {
   display: flex;
-  gap: 8px;
+  gap: 10px;
   justify-content: flex-end;
 }
 
 .icon-btn {
-  background: white;
-  border: 1px solid #E5E7EB;
-  padding: 8px;
-  border-radius: 10px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 12px;
   cursor: pointer;
   transition: all 0.2s;
   display: flex;
   align-items: center;
-  color: #6B7280;
+  color: #9CA3AF;
 }
 
 .icon-btn:hover {
-  border-color: #111;
-  color: #111;
-  background: #F9FAFB;
+  background: #222;
+  color: #fff;
 }
 
-.icon-btn.check:hover {
-  color: #10B981;
-  border-color: #10B981;
-}
-
-.icon-btn.trash:hover {
-  color: #EF4444;
-  border-color: #EF4444;
-}
+.icon-btn.eye:hover { border-color: #9eff00; color: #9eff00; }
+.icon-btn.check:hover { border-color: #9eff00; background: #9eff00; color: #000; }
+.icon-btn.trash:hover { border-color: #EF4444; color: #EF4444; }

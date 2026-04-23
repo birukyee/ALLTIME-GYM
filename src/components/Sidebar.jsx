@@ -1,9 +1,11 @@
 
+
 import React from 'react';
 import { supabase } from '../lib/supabase';
-import { LayoutDashboard, Users, LogOut, TrendingUp } from 'lucide-react';
+import { LayoutDashboard, Users, LogOut } from 'lucide-react';
 import './Sidebar.css';
 import gymLogo from '../assets/teddy.jpg';
+
 export default function Sidebar({ activePage, setActivePage, userEmail }) {
   
   const handleSignOut = async () => {
@@ -13,15 +15,14 @@ export default function Sidebar({ activePage, setActivePage, userEmail }) {
 
   return (
     <aside className="gym-sidebar">
-      {/* Top Section: Logo and Navigation */}
-      <div className="sidebar-nav-content">
+      {/* Top Section */}
+      <div className="sidebar-top-content">
         <div className="sidebar-header">
-           <div className="logo-badge">
-            {/* Replace 'logo.png' with your actual image path */}
+          <div className="logo-badge">
             <img src={gymLogo} alt="Gym Logo" className="logo-img" />
           </div>
           <div className="profile-details">
-            <h2 className="text-gradient-lime text-4xl mb-2">ALL TIME GYM PORTAL</h2>
+            <h2 className="text-gradient-lime">ALL TIME GYM</h2>
             <p className="user-email">{userEmail}</p>
           </div>
         </div>
@@ -31,25 +32,25 @@ export default function Sidebar({ activePage, setActivePage, userEmail }) {
             className={`nav-btn ${activePage === 'dashboard' ? 'active' : ''}`}
             onClick={() => setActivePage('dashboard')}
           >
-            <LayoutDashboard size={20} /> 
-            <span>Dashboards</span>
+            <LayoutDashboard size={22} /> 
+            <span>Dashboard</span>
           </button>
           
           <button 
             className={`nav-btn ${activePage === 'members' ? 'active' : ''}`}
             onClick={() => setActivePage('members')}
           >
-            <Users size={20} /> 
-            <span>Member</span>
+            <Users size={22} /> 
+            <span>Members</span>
           </button>
         </nav>
       </div>
 
-      {/* Bottom Section: Sign Out */}
+      {/* Bottom Section */}
       <div className="sidebar-footer">
         <button className="nav-btn signout-btn" onClick={handleSignOut}>
-          <LogOut size={20} /> 
-          <span>Sign Out</span>
+          <LogOut size={22} /> 
+          <span>Logout</span>
         </button>
       </div>
     </aside>

@@ -1,32 +1,58 @@
+/* Container Layout */
 .add-member-view {
   padding: 2rem;
-  max-width: 900px;
+  max-width: 850px;
   margin: 0 auto;
+  min-height: 100vh;
 }
 
+/* Navigation */
 .back-btn {
   background: none;
   border: none;
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #6B7280;
+  color: #9CA3AF;
   font-weight: 600;
   cursor: pointer;
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
 }
 
+.back-btn:hover {
+  color: #9eff00;
+}
+
+/* The Main Card - Corporate Dark Theme */
 .add-card {
-  background: white;
-  padding: 3rem;
-  border-radius: 24px;
-  border: 1px solid #F3F4F6;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  background: #111111; /* Deep Charcoal */
+  padding: 3.5rem;
+  border-radius: 28px;
+  border: 1px solid #222;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
 }
 
-.form-header h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; }
-.form-header p { color: #9CA3AF; margin-bottom: 2.5rem; }
+/* Header & Typography */
+.form-header h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
 
+.text-gradient-lime {
+  background: linear-gradient(90deg, #dfff4f, #9eff00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-header p {
+  color: #6B7280;
+  margin-bottom: 2.5rem;
+}
+
+/* Form Grid */
 .input-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -34,35 +60,56 @@
   margin-bottom: 1.5rem;
 }
 
-.field-group { display: flex; flex-direction: column; gap: 8px; }
-.field-group.full-width { grid-column: span 2; }
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field-group.full-width {
+  grid-column: span 2;
+}
 
 .field-group label {
   font-size: 0.85rem;
   font-weight: 700;
-  color: #374151;
+  color: #9CA3AF;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
+/* Inputs */
 .field-group input {
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid #E5E7EB;
-  background: #F9FAFB;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: #fff;
   font-size: 1rem;
-  transition: all 0.2s;
+  transition: all 0.2s ease;
 }
 
 .field-group input:focus {
-  border-color: #111;
-  background: white;
+  border-color: #9eff00;
+  background: #000;
   outline: none;
+  box-shadow: 0 0 0 4px rgba(158, 255, 0, 0.1);
 }
 
-/* Plan Selection Styles */
-.section-title { font-size: 0.85rem; font-weight: 700; margin: 2rem 0 1rem; text-transform: uppercase; color: #9CA3AF; }
+/* Plan Selection */
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1.2rem;
+  color: #9eff00;
+  text-transform: uppercase;
+}
 
 .plan-grid-selection {
   display: grid;
@@ -72,53 +119,97 @@
 }
 
 .plan-item {
-  padding: 16px;
-  border: 2px solid #F3F4F6;
-  border-radius: 16px;
+  padding: 20px 10px;
+  border: 2px solid #222;
+  border-radius: 18px;
   cursor: pointer;
   text-align: center;
-  transition: all 0.2s;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #151515;
+}
+
+.plan-item:hover {
+  border-color: #444;
 }
 
 .plan-item.active {
-  background: #111;
-  color: white;
-  border-color: #111;
+  background: rgba(158, 255, 0, 0.05);
+  color: #9eff00;
+  border-color: #9eff00;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
-.plan-n { display: block; font-weight: 700; font-size: 0.9rem; }
-.plan-p { font-size: 0.8rem; opacity: 0.7; }
+.plan-n {
+  display: block;
+  font-weight: 800;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
 
-/* The "Beautiful Box" for the Calculated End Date */
+.plan-p {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Expiration Box */
 .date-display-box {
-  padding: 14px;
-  border-radius: 12px;
-  background: #ECFDF5; /* Light Green */
-  border: 1.5px dashed #10B981; /* Dashed Green */
-  color: #065F46;
-  font-weight: 700;
-  font-size: 1rem;
-  min-height: 52px; /* Matches height of input */
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(158, 255, 0, 0.1);
+  border: 1.5px dashed #9eff00;
+  color: #9eff00;
+  font-weight: 800;
+  font-size: 1.1rem;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
-/* Save Button */
+/* Main Action Button */
 .confirm-btn {
   width: 100%;
-  padding: 18px;
-  background: #111;
-  color: white;
+  padding: 20px;
+  background: #9eff00;
+  color: #000;
   border: none;
-  border-radius: 14px;
-  font-weight: 700;
-  font-size: 1rem;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
   cursor: pointer;
-  margin-top: 1rem;
-  transition: transform 0.2s;
+  margin-top: 1.5rem;
+  transition: all 0.3s ease;
 }
 
 .confirm-btn:hover {
-  transform: translateY(-2px);
-  background: #000;
+  transform: translateY(-3px);
+  background: #bfff00;
+  box-shadow: 0 15px 30px rgba(158, 255, 0, 0.2);
 }
+
+.confirm-btn:active {
+  transform: translateY(0);
+}
+
+/* Date Picker Icon Color Fix */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* Makes the calendar icon white in dark mode */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

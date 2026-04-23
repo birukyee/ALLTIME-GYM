@@ -3,176 +3,6 @@
   max-width: 1100px;
   margin: 0 auto;
   padding: 2rem;
-  animation: profileFadeIn 0.4s ease-out;
-}
-
-@keyframes profileFadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-
-.back-navigation {
-  background: #ffffff;
-  border: 1px solid #E5E7EB;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #374151;
-  font-weight: 600;
-  cursor: pointer;
-  margin-bottom: 2rem;
-  padding: 10px 18px;
-  border-radius: 10px;
-  transition: all 0.2s;
-}
-
-.back-navigation:hover {
-  background: #F9FAFB;
-  border-color: #D1D5DB;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-}
-
-.profile-main-card {
-  background: white;
-  border-radius: 24px;
-  display: grid;
-  grid-template-cols: 320px 1fr; 
-  overflow: hidden;
-  border: 1px solid #F3F4F6;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
-}
-
-.profile-sidebar {
-  background: #F9FAFB;
-  padding: 4rem 2rem;
-  text-align: center;
-  border-right: 1px solid #F3F4F6;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.avatar-large {
-  width: 100px;
-  height: 100px;
-  background: #111111;
-  color: #ffffff;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.5rem;
-  font-weight: 800;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
-}
-
-.profile-sidebar h2 {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #111;
-  margin-bottom: 0.5rem;
-}
-
-
-.profile-info-content {
-  padding: 4rem;
-}
-
-.info-section {
-  margin-bottom: 3.5rem;
-}
-
-.info-section h3 {
-  font-size: 0.8rem;
-  color: #9CA3AF;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: 2rem;
-  border-bottom: 1px solid #F3F4F6;
-  padding-bottom: 10px;
-}
-
-
-.info-grid {
-  display: grid;
-  grid-template-cols: 1fr 1fr;
-  gap: 2.5rem;
-}
-
-.info-box label {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 700;
-  font-size: 0.85rem;
-  color: #111;
-  margin-bottom: 0.75rem;
-}
-
-.info-box label svg {
-  color: #9CA3AF;
-}
-
-.info-box p {
-  color: #4B5563;
-  font-size: 1.05rem;
-  margin: 0;
-  background: #F9FAFB;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #F3F4F6;
-}
-
-
-.badge-large {
-  padding: 8px 20px;
-  border-radius: 99px;
-  font-weight: 800;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-top: 1rem;
-}
-
-.badge-large.paid {
-  background: #ECFDF5;
-  color: #10B981;
-  border: 1px solid #D1FAE5;
-}
-
-.badge-large.pending, .badge-large.unpaid {
-  background: #FEF2F2;
-  color: #EF4444;
-  border: 1px solid #FEE2E2;
-}
-
-@media (max-width: 768px) {
-  .profile-main-card {
-    grid-template-cols: 1fr;
-  }
-  
-  .profile-sidebar {
-    border-right: none;
-    border-bottom: 1px solid #F3F4F6;
-    padding: 2rem;
-  }
-  
-  .profile-info-content {
-    padding: 2rem;
-  }
-  
-  .info-grid {
-    grid-template-cols: 1fr;
-    gap: 1.5rem;
-  }
-} */
-
-.profile-view-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 2rem;
   animation: profileFade 0.4s ease;
 }
 
@@ -235,7 +65,7 @@
   margin-bottom: 0.5rem;
 }
 
-/* Fast Renew Button Style */
+
 .fast-renew-btn {
   margin-top: 2rem;
   width: 100%;
@@ -300,7 +130,7 @@ grid-template-columns: repeat(2, 1fr);
   border: 1px solid #F3F4F6;
 }
 
-/* Status Badges */
+
 .badge-large {
   padding: 6px 16px;
   border-radius: 99px;
@@ -320,7 +150,7 @@ grid-template-columns: repeat(2, 1fr);
 }
 @media (max-width: 600px) {
   .info-grid {
-    grid-template-columns: 1fr; /* Stacks boxes on mobile */
+    grid-template-columns: 1fr;
   }
 }
 .admin-actions-vertical button {
@@ -335,7 +165,7 @@ grid-template-columns: repeat(2, 1fr);
   border: none;
   transition: 0.2s;
 }
-/* Modal Overlay */
+
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -349,7 +179,7 @@ grid-template-columns: repeat(2, 1fr);
   z-index: 1000;
 }
 
-/* Confirmation Card */
+
 .confirmation-card {
   background: #fff;
   padding: 2rem;
@@ -399,4 +229,228 @@ grid-template-columns: repeat(2, 1fr);
 .btn-cancel:hover { background: #E5E7EB; }
 
 .btn-delete { background: #FEF2F2; color: #EF4444; border: 1px solid #FEE2E2 !important; }
-.btn-delete:hover { background: #FEE2E2; }
+.btn-delete:hover { background: #FEE2E2; } */
+
+/* Container & Animation */
+.profile-view-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  animation: profileFade 0.4s ease;
+  color: #ffffff;
+}
+
+@keyframes profileFade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Navigation - Now Dark & Sleek */
+.back-navigation {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9CA3AF;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  padding: 10px 18px;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.back-navigation:hover {
+  color: #9eff00;
+  border-color: #9eff00;
+}
+
+/* Main Card - High-End Dark Mode */
+.profile-main-card {
+  background: #111111;
+  border-radius: 28px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  overflow: hidden;
+  border: 1px solid #222;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Sidebar */
+.profile-sidebar {
+  background: #0a0a0a;
+  padding: 4rem 2rem;
+  text-align: center;
+  border-right: 1px solid #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-large {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #9eff00, #dfff4f);
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 20px rgba(158, 255, 0, 0.2);
+}
+
+.profile-sidebar h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+/* Bright Lime Text Gradient */
+.text-lime-accent {
+  color: #9eff00 !important;
+  font-weight: 700;
+}
+
+/* Status Badges */
+.badge-large {
+  padding: 8px 20px;
+  border-radius: 99px;
+  font-weight: 800;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.badge-large.paid { background: rgba(158, 255, 0, 0.1); color: #9eff00; border: 1px solid #9eff00; }
+.badge-large.expired, .badge-large.pending { background: rgba(239, 68, 68, 0.1); color: #EF4444; border: 1px solid #EF4444; }
+
+/* Admin Buttons */
+.admin-actions-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 2.5rem;
+}
+
+.btn-approve {
+  background: #9eff00 !important;
+  color: #000 !important;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.2s;
+}
+
+.btn-approve:hover { transform: translateY(-2px); background: #bfff00 !important; }
+
+.btn-delete-profile {
+  background: transparent;
+  color: #EF4444;
+  border: 1px solid #440000 !important;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Info Content Area */
+.profile-info-content {
+  padding: 4rem;
+  background: #111;
+}
+
+.info-section h3 {
+  font-size: 0.9rem;
+  color: #9eff00; /* LIME SECTION TITLES */
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #222;
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.info-box {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+
+.info-box label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6B7280;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.info-box p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff; /* Default text color */
+}
+
+/* Specifically for Lifetime Total */
+.total-amount {
+  color: #9eff00 !important;
+  font-size: 1.4rem !important;
+  font-weight: 800 !important;
+}
+
+/* Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.confirmation-card {
+  background: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 24px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+.confirmation-card h3 { color: #fff; margin-bottom: 1rem; }
+.btn-danger { background: #EF4444; color: white; padding: 12px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.btn-secondary { background: #333; color: #fff; padding: 12px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+
+@media (max-width: 850px) {
+  .profile-main-card { grid-template-columns: 1fr; }
+  .profile-sidebar { border-right: none; border-bottom: 1px solid #222; }
+}
