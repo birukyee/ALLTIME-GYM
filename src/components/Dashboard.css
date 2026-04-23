@@ -102,6 +102,40 @@
   visibility: visible;
   opacity: 1;
 }
+.report-select {
+  background-color: #1a1a1a;
+  color: #9eff00; /* Lime text */
+  border: 1px solid #9eff00;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  appearance: none; /* Removes default arrow for a cleaner look */
+}
+
+.report-select:hover {
+  background-color: #9eff00;
+  color: #000;
+  box-shadow: 0 0 15px rgba(158, 255, 0, 0.3);
+}
+
+.report-controls {
+  position: relative;
+}
+
+/* Optional: Add a custom arrow icon for the select */
+.report-controls::after {
+  content: '▼';
+  font-size: 0.7rem;
+  color: inherit;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
 
 /* Recharts Customization */
 .recharts-cartesian-grid-horizontal line { stroke: #222; }
